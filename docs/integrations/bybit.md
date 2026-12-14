@@ -88,6 +88,10 @@ expects. It is not part of the signed payload, so carrying one leaves the
 request the venue authenticates byte-for-byte unchanged and the order's own
 identity untouched. Left unset, no such header is sent.
 
+Use the sandbox execution client with the Bybit data
+client for paper trading: `examples/configs/sandbox-bybit-ema-cross.json` is
+that node, ready to run with `bytex run --config`.
+
 ## Data
 
 - Quotes from `orderbook.1`, trades from `publicTrade`, bars from `kline.*`
